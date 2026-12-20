@@ -3,10 +3,10 @@
 **Junior Data Engineer** with a background in Control & Automation Engineering. I build data
 workflows from messy source to decision-ready dashboard.
 
-Porto, Portugal · Open to **Data Analyst / BI Analyst / Junior Data Engineer** roles ·
+Porto, Portugal · Open to **Data Analyst / BI Analyst / Junior Data Engineer** roles in Porto (hybrid/on-site) or remote ·
 [LinkedIn](https://linkedin.com/in/andressaavelar) · [Portfolio](https://aavelarbelo.github.io/) · eng.belo@gmail.com
 
-I hold a Post-Graduate degree in **Big Data & Decision Making** from **ISEP (Porto)**. I like the
+I hold a **Postgraduate Diploma in Big Data & Decision Making** (*Pós-Graduação em BigData & Decision Making*) from **ISEP (Porto)**, 2026. I like the
 unglamorous part of data work: taking **fragmented, unreliable data** and making it **clean,
 traceable and useful**, with quality checks and clear documentation.
 
@@ -21,7 +21,7 @@ de Dados e Carreira Tech*, led by Senior Data Engineer Jader Greiner
 
 ## Featured: LLM Job Application Assistant
 
-[llm-job-application-assistant](https://github.com/aavelarbelo/llm-job-application-assistant) · *personal project, 2026 · ran daily 19–26 Nov 2026, paused since the n8n trial ended*
+[llm-job-application-assistant](https://github.com/aavelarbelo/llm-job-application-assistant) · *personal project, 2026 · ran daily for 8 days on real job alerts (19–26 Nov 2026), paused since the n8n trial ended*
 
 **Problem:** use an LLM to screen job postings and tailor CVs faster, without letting it invent
 experience, round numbers up or misread a profile.
@@ -36,10 +36,10 @@ experience, round numbers up or misread a profile.
 - **Found in testing:** responses were truncated because adaptive thinking used 5,764 of 6,000
   output tokens; fixed through the thinking configuration and token limit. Measured cost:
   ≈ US$ 0.04 per posting.
-- **Production run (19–26 Nov):** at least 22 evaluations of 10+ distinct roles; 5 roles scored
+- **8-day daily run (19–26 Nov):** at least 22 evaluations of 10+ distinct roles; 5 roles scored
   60+ and arrived with a tailored CV and letter, for ≈ US$1 in API cost. It also exposed 3 bugs
   (duplicates, blank postings, a Google Sheets credential error), each caught by the error
-  alert; details in the [project README](https://github.com/aavelarbelo/llm-job-application-assistant#production-run-1926-nov-2026).
+  alert; details in the [project README](https://github.com/aavelarbelo/llm-job-application-assistant#8-day-daily-run-1926-nov-2026).
 - **Stack:** `n8n` · `Claude API` · `Python` · `python-docx` · `Gmail` · `Google Sheets`
 
 ## Also: UrbanEco, energy efficiency and housing prices in Porto
@@ -70,10 +70,9 @@ experience, round numbers up or misread a profile.
 
 | | |
 |---|---|
-| **Used in projects** | Python (pandas, NumPy, scikit-learn, Selenium) · SQL · PostgreSQL · Power BI · Docker · Git |
+| **Used in projects** | Python (pandas, NumPy, scikit-learn, Selenium) · SQL · PostgreSQL · data quality checks · Power BI · Excel · Docker · Git |
 | **LLM applications** | Claude API · prompt and context engineering · structured JSON output · n8n workflow automation |
-| **From my postgrad** | data warehousing · data quality · CRISP-DM · Spark · Kafka · NoSQL |
-| **Currently learning** | Airflow · Snowflake · dbt (Data Engineering bootcamp, in progress) |
+| **Coursework** | data warehousing · CRISP-DM · Spark · Kafka · NoSQL · Airflow · Snowflake · dbt |
 
 *Engineer by training, data professional by choice. I care about work that is reliable,
 traceable, and honest about its limits.*
